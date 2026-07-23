@@ -3,7 +3,6 @@
 I am officially a Scrimbassador at Scrimba! 🚀
 
 
-- 🌱 I’m currently learning JavaScript
 - Threads: https://www.threads.com/@habilagiftt
 - Twitter/X: https://x.com/habila_gif33419
 - Scrimba: https://scrimba.com/@skipperhk
